@@ -14,5 +14,7 @@ if __name__ == '__main__':
     print_hi('PyCharm,第一次测试')
     print_hi('PyCharm,第二次测试')
     print_hi('PyCharm,第二次测试,对master合并测试')
+    print_hi('PyCharm,进行分支测试1')
+
 
 # 访问 https://www.jetbrains.com/help/pycharm/ 获取 PyCharm 帮助
